@@ -12,4 +12,6 @@ train.csv ---> Archivo CSV que contiene los datos de entrenamiento descargados.
 
 datos_clean.csv ---> Archivo CSV que contiene los datos preprocesados.
 
+gender_submission.csv ---> Archivo CSV con los datos que se relacionan con los registros del archivo test.csv.
+
 
