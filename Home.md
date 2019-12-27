@@ -4,6 +4,8 @@ Contiene los siguientes ficheros:
 
 respuestas.rmd ---> Archivo que contiene las respuestas de las preguntas de la práctica junto con el código realizado en R.
 
+respuestas.pdf ---> Archivo generado por R.
+
 test.csv ---> Archivo CSV que contiene los datos test descargados.
 
 train.csv ---> Archivo CSV que contiene los datos de entrenamiento descargados.
